@@ -1,0 +1,1 @@
+# Global_fire_patches_data
